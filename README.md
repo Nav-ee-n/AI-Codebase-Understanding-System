@@ -129,7 +129,7 @@ ai-codebase-analyzer/
 
 ---
 
-### Step 1 — Clone this repo
+### Step 1 — Clone this repository
 
 ```bash
 git clone https://github.com/Nav-ee-n/ai-codebase-analyzer.git
